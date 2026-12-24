@@ -1,0 +1,1 @@
+window.departDuSite=["01-bc109289",6,"Hha9dJ4Qb4Z57P7BYnM4yw==","bc109289"];
