@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=8,user-scalable=yes"><meta name="robots" content="noindex"><title>La mémoire de Los Alamos</title><link rel="stylesheet" href="style.css?myad7zv5"></head><body>
+<div id="cadre"><div id="scene"></div></div>
+<div id="charge" role="status" hidden>Chargement…</div>
+<div id="erreur" role="alert" hidden><span>La page n'a pas pu se charger.</span><button>Réessayer</button></div>
+<div id="accueil" hidden><button id="reprendre">Reprendre ma partie</button><button id="debut">Recommencer au début</button></div>
+<script src="moteur.js?myad7zv5"></script><script>
+avecSons=true;const DEPART=["01","FbKPzFRvKbvq","EBI1gvLF9NlxFsTKOYQMyA==","p"];window.TITRES={"fr":"La mémoire de Los Alamos","en":"The Memory of Los Alamos"};window.auDebut=()=>{try{Object.keys(localStorage).filter(k=>/^(puzzle|souvenir)-/.test(k)).forEach(k=>localStorage.removeItem(k))}catch(e){}va(DEPART,true)};taille();let suite=null;try{suite=JSON.parse(localStorage[PARTIE]||'null')}catch(e){}
+if(suite&&suite.length===4&&suite[1]!==DEPART[1]){$('accueil').hidden=false;try{if(localStorage[PARTIE_LANGUE]==='en'){document.documentElement.lang='en';$('reprendre').textContent='Resume my game';$('debut').textContent='Start again'}}catch(e){}$('reprendre').onclick=()=>{$('accueil').hidden=true;va(suite)};$('debut').onclick=()=>{$('accueil').hidden=true;auDebut()}}else auDebut();
+</script></body></html>
